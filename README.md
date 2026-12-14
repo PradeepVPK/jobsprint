@@ -2,6 +2,8 @@
 
 JobSprint is a mobile-friendly web app for shortlisting job listings from LinkedIn, Naukri, and other sources. It extracts the title, company, link, and source from shared text, lets you review the result, and sends the entry to a Google Sheets webhook.
 
+[Open the live demo with a sample listing](https://pradeepvpk.github.io/jobsprint/?title=Backend%20Engineer%20at%20Acme&url=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F1234567890%2F)
+
 ## Try it locally
 
 ```sh
